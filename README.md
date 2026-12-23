@@ -2,7 +2,7 @@
 
 [![Lean 4](https://img.shields.io/badge/Lean%204-v4.36.0-blue.svg)](https://lean-lang.org/)
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
-[![unsolved-science](https://img.shields.io/badge/unsolved--science-FORM--21223-informational.svg)](https://github.com/Okidoki9903/unsolved-science)
+[![unsolved-science](https://img.shields.io/badge/unsolved--science-PR%20%235045-informational.svg)](https://github.com/Okidoki9903/unsolved-science/pull/5045)
 
 **Problem Source:** The RTA List of Open Problems (`FORM-21223`), **Problem #49** (Miki Hermann, December 1991).
 **Title:** *"Can completion always be made terminating when limiting the depth of occurrences of critical pairs?"*
